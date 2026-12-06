@@ -1,0 +1,272 @@
+[
+  {
+    "id": "allemagne",
+    "lieu": "Allemagne",
+    "latitude": 51.2,
+    "longitude": 10.4,
+    "filtres": [
+      "journee",
+      "chaleur"
+    ],
+    "texte": "Dans les écoles allemandes, la règle du « Hitzefrei » stipule que si le thermomètre témoin de l’école affiche plus de 25 °C dans l’établissement, les élèves sont automatiquement libérés et peuvent rentrer chez eux.",
+    "sources": [
+      "https://www.lemonde.fr/planete/article/2026/08/27/canicule-en-allemagne-15-800-morts-liees-a-la-chaleur-les-plus-de-75-ans-particulierement-touches_6758449_3244.html",
+      "https://www.radiofrance.fr/franceinfo/podcasts/c-est-comment-ailleurs/les-mesures-contre-la-canicule-en-allemagne-et-en-espagne-3071806"
+    ],
+    "images": []
+  },
+  {
+    "id": "rajasthan",
+    "lieu": "Désert du Thar au Rajasthan, Inde",
+    "latitude": 26.9,
+    "longitude": 70.9,
+    "filtres": [
+      "batiments",
+      "chaleur"
+    ],
+    "texte": "La Rajkumari Ratnavati Girls’ School, imaginée par l’architecte Diana Kellogg, a été conçue pour optimiser l’aération et briser le soleil en laissant passer l’air. Elle est construite avec des matériaux performants face à la chaleur et vernaculaires, extraits dans la région de l’école. Elle intègre aussi un système de récupération d’eau de pluie et des panneaux solaires pour fournir l’école en énergie verte. Néanmoins, elle n’est pas adaptée aux inondations, qui sont de plus en plus fréquentes et de plus en plus intenses à cause du dérèglement : l’année dernière, l’une d’entre elles a fait déborder la rivière et a arraché une partie du sol de l’école.",
+    "sources": [
+      "https://www.franck-boutte.com/fr/entries/the-rajkumari-ratnavati-girls-school-inde",
+      "https://www.lexpress.fr/informations/en-plein-desert-indien-une-ecole-comme-oasis-de-fraicheur-MRKUTECYWNGZHPSQHHNJDA7JWM/?cmp_redirect=true"
+    ],
+    "images": [
+      {
+        "fichier": "images/rajasthan.webp",
+        "description": "Vue aérienne de la Rajkumari Ratnavati Girls’ School, un bâtiment ovale en grès dans le désert",
+        "legende": "Diana Kellogg, *Rajkumari Ratnavati Girls’ School*, 2024. Crédit photo : Idrees MOHAMMED."
+      }
+    ]
+  },
+  {
+    "id": "barcelone",
+    "lieu": "Barcelone, Espagne",
+    "latitude": 41.39,
+    "longitude": 2.17,
+    "filtres": [
+      "batiments",
+      "chaleur"
+    ],
+    "texte": "Le projet « Refugios Climáticos en las Escuelas », porté par la mairie de Barcelone, consiste à proposer aux écoles un catalogue de solutions architecturales et micro-architecturales pour transformer leur cour en îlot de fraîcheur. Ce projet est mené en collectivité, en incluant les élèves des écoles, les professeurs et les parents d’élèves. Il est donc aussi utilisé comme un outil pédagogique pour sensibiliser les enfants au dérèglement climatique et pour créer du lien entre les habitants. Grâce au projet, en 2022, 11 écoles publiques ont été rénovées : 1 000 mètres carrés de béton ont été remplacés par des espaces verts, 74 arbres ont été plantés, 2 213 mètres carrés d’ombre ont été créés et 26 nouveaux points d’eau ont été installés.",
+    "sources": [
+      "https://bidce.org/fr/experience/93",
+      "https://bidce.org/pt/experiencia/93",
+      "https://actu.orange.fr/france/canicule-a-l-ecole-comment-les-pays-voisins-adaptent-les-cours-face-aux-fortes-chaleurs-magic-CNT000002q4BAI.html"
+    ],
+    "images": [
+      {
+        "fichier": "images/barcelone.webp",
+        "description": "Préau en bois ombragé dans une cour d’école, avec des arbres et des bancs où sont assis des élèves",
+        "legende": "Urban Innovative Action (UIA) program, *Refugios Climáticos en las Escuelas, école de Llorers*, années 2010. Crédit photo : Andrés Flajszer."
+      }
+    ]
+  },
+  {
+    "id": "italie",
+    "lieu": "Italie",
+    "latitude": 42.8,
+    "longitude": 12.6,
+    "filtres": [
+      "annee",
+      "gouvernance",
+      "chaleur"
+    ],
+    "texte": "En Italie, les cours ne commencent qu’à la mi-septembre et se terminent à la mi-juin. Cela permet d’éviter la majeure partie des périodes de fortes chaleurs à l’école. Par contre, les vacances dans l’année sont beaucoup plus rares (il n’y en a que deux) et les élèves sont donc plus fatigués à la fin de l’année. L’école italienne a aussi adopté un système décentralisé avec le principe d’autonomie : les directeurs d’école et le conseil d’école peuvent décider des emplois du temps (horaires dans la journée) mais aussi des jours où se déroulent les classes. Seul le volume horaire est fixé par le gouvernement : cette souplesse permet à chaque école et à chaque région de s’adapter suivant ses conditions climatiques.",
+    "sources": [
+      "https://www.sinstallerarome.com/fr/blog/vie-quotidienne/le-systeme-scolaire-en-italie/",
+      "https://www.fondationpourlecole.org/blog/la-revolution-silencieuse-de-lecole-italienne-un-modele-pour-la-france/",
+      "https://actu.orange.fr/france/canicule-a-l-ecole-comment-les-pays-voisins-adaptent-les-cours-face-aux-fortes-chaleurs-magic-CNT000002q4BAI.html"
+    ],
+    "images": []
+  },
+  {
+    "id": "bangladesh",
+    "lieu": "Rives du Gange, Bangladesh",
+    "latitude": 24.0,
+    "longitude": 89.3,
+    "filtres": [
+      "batiments",
+      "inondations"
+    ],
+    "texte": "Dans un pays où 10 % des terres se trouvent en dessous du niveau de la mer, les inondations sont un enjeu important. Au bord du Gange, l’architecte Mohammed Rezwan a créé un projet d’école flottante : l’école se trouve sur une sorte de bateau qui passe de rive en rive pour récupérer les enfants, qui y passent ensuite la journée. Une vingtaine d’écoles sont aujourd’hui en activité.",
+    "sources": [
+      "https://www.franceinfo.fr/monde/bangladesh/bangladesh-des-ecoles-flottantes-pour-s-adapter-a-la-montee-des-eaux_3406475.html",
+      "https://www.wedemain.fr/sauver-la-planete/actions-ecologiques/mohammed-rezwan-lhomme-qui-fait-flotter-le-bangladesh-1129581"
+    ],
+    "images": [
+      {
+        "fichier": "images/bangladesh.webp",
+        "description": "Des enfants tenant leurs cahiers sur une école flottante en bambou équipée de panneaux solaires",
+        "legende": "Mohammed Rezwan, *École flottante*, 2018. Crédit photo : Abir Abdullah / Shidhulai Swanirvar Sangstha."
+      }
+    ]
+  },
+  {
+    "id": "gando",
+    "lieu": "Gando, Burkina Faso",
+    "latitude": 11.84,
+    "longitude": -0.62,
+    "filtres": [
+      "batiments",
+      "chaleur"
+    ],
+    "texte": "L’école primaire de Gando a été construite en 2001 par Francis Kéré, en étroite collaboration avec la communauté de Gando. Les principaux enjeux étaient son aération et son éclairage. Elle est constituée de briques de terre et de ciment, protégées par un toit en tôle. Son plafond est perforé, ce qui permet d’évacuer l’air chaud, et le toit en tôle permet de la protéger de la pluie. Ses matériaux et les savoir-faire utilisés sont vernaculaires et elle a été réalisée avec les habitants et les futurs élèves. Ce projet a remporté le prix Aga Khan d’architecture en 2004 et le Prix mondial d’architecture durable en 2009.",
+    "sources": [
+      "https://www.kerearchitecture.com/work/building/gando-primary-school-3"
+    ],
+    "images": [
+      {
+        "fichier": "images/gando.webp",
+        "description": "L’école de Gando : murs en briques de terre sous un grand toit en tôle surélevé",
+        "legende": "Francis Kéré, *École primaire de Gando*, 2001. Crédit photo : Simeon Duchoud."
+      }
+    ]
+  },
+  {
+    "id": "arizona",
+    "lieu": "Arizona, États-Unis",
+    "latitude": 34.2,
+    "longitude": -111.7,
+    "filtres": [
+      "pedagogie",
+      "chaleur"
+    ],
+    "texte": "Le programme « HeatReady Schools » a été lancé en 2017. Il accompagne les écoles dans la préparation aux vagues de chaleur, leur anticipation et l’adaptation nécessaire pour préserver les plus fragiles. Le programme peut décerner un label et nommer des ambassadeurs dans les écoles, et propose des supports pédagogiques pour les élèves, les professeurs et les parents. Il offre également une méthode et des supports pour évaluer où se trouve l’école dans la progression « HeatReady », quels points elle peut améliorer ou commencer, et ceux qu’elle maîtrise déjà. On trouve sur le site, en accès gratuit, un arbre de progression qui aide à organiser les priorités et à communiquer avec les enfants sur les actions déjà réalisées.",
+    "sources": [
+      "https://globalfutures.asu.edu/heatready/schools/about/",
+      "https://globalfutures.asu.edu/heatready/schools/resources/"
+    ],
+    "images": [
+      {
+        "fichier": "images/arizona-1.webp",
+        "description": "Affiche HeatReady : « What we are already doing to be HeatReady! », avec un panier à remplir",
+        "entiere": true,
+        "legende": "Arizona State University, *Heat Ready Schools, panier de progression*, 2017."
+      },
+      {
+        "fichier": "images/arizona-2.webp",
+        "description": "Affiche HeatReady : arbre de progression pour organiser les priorités de l’école",
+        "entiere": true,
+        "legende": "Arizona State University, *Heat Ready Schools, arbre de priorisation*, 2017."
+      }
+    ]
+  },
+  {
+    "id": "la-reunion",
+    "lieu": "La Réunion, France",
+    "latitude": -21.12,
+    "longitude": 55.53,
+    "filtres": [
+      "annee",
+      "chaleur",
+      "inondations"
+    ],
+    "texte": "La Réunion a un calendrier scolaire différent de celui des académies de la métropole : les élèves rentrent mi-août (pendant la saison sèche, qui est moins chaude) et finissent début juillet. En contrepartie, ils ont un mois et demi de vacances en janvier (pendant la saison des pluies, qui est plus chaude). Ce décalage permet d’éviter d’avoir classe pendant la période la plus chaude de l’année (le mois de janvier) ainsi que pendant le pic de la saison des pluies, qui entraîne parfois des inondations et des complications pour se déplacer sur l’île. Néanmoins, ce calendrier est assez critiqué car il crée de longues périodes sans vacances, difficiles et fatigantes pour les enfants.",
+    "sources": [
+      "https://meteofrance.re/fr/climat",
+      "https://reunion.sgen-cfdt.fr/dossier/calendrier-scolaire-de-lacademie-de-la-reunion/"
+    ],
+    "images": []
+  },
+  {
+    "id": "barcarena",
+    "lieu": "Barcarena, Brésil",
+    "latitude": -1.51,
+    "longitude": -48.62,
+    "filtres": [
+      "batiments",
+      "chaleur",
+      "inondations"
+    ],
+    "texte": "La commune de Barcarena ne subit pas de phénomènes climatiques violents, mais plutôt subtils et silencieux : l’instabilité des cours d’eau et de leurs rives empêche les enfants de se rendre à l’école. L’école municipale Maria Naura Gouvêa a été conçue pour permettre aux enfants d’avoir accès à un enseignement durable et stable malgré cela. Son architecture a été pensée contre les inondations, l’érosion et la chaleur. Elle possède son propre accès à l’eau potable grâce à un puits, des panneaux solaires pour se fournir en électricité et un accès satellite à internet. Ce bâtiment s’accompagne aussi d’un programme pédagogique pour sensibiliser les enfants au recyclage et au réemploi, et leur apprendre à prendre soin de la nature qui les entoure.",
+    "sources": [
+      "https://news.un.org/fr/story/2025/11/1157918"
+    ],
+    "images": [
+      {
+        "fichier": "images/barcarena.webp",
+        "description": "Maisons sur pilotis au bord d’un cours d’eau boueux, à Barcarena",
+        "legende": "Renato Ogawa, *École municipale Maria Naura Gouvêa*, années 2020. Crédit photo : UN News/Felipe de Carvalho."
+      }
+    ]
+  },
+  {
+    "id": "australie",
+    "lieu": "Australie",
+    "latitude": -25.5,
+    "longitude": 134.5,
+    "filtres": [
+      "pedagogie",
+      "chaleur"
+    ],
+    "texte": "Depuis 1985, un trou dans la couche d’ozone s’est formé au-dessus de l’Antarctique. Bien qu’il ne soit pas directement au-dessus, le manque de protection contre les UV du soleil se ressent en Australie. Pour protéger la population des risques, le gouvernement a mis en place des programmes dès l’école maternelle pour sensibiliser les enfants aux dangers des rayons UV et leur apprendre à s’en protéger. Des chapitres sur leurs effets sont intégrés dans les programmes de sciences et de santé. L’État de Victoria a aussi cofinancé et produit une application pour informer sur les niveaux d’UV, donner des conseils et éduquer les habitants sur les bons gestes à adopter.",
+    "sources": [
+      "https://legrandcontinent.eu/fr/2026/04/06/le-trou-dans-la-couche-dozone-devrait-continuer-de-se-resorber-et-retrouver-son-niveau-de-1980-dici-2040/",
+      "https://www.sunsmart.com.au/",
+      "https://www.climatecouncil.org.au/uploads/1f35ac5d6abdd932233d4b1d9a44721b.pdf"
+    ],
+    "images": [
+      {
+        "fichier": "images/australie.webp",
+        "description": "Page d’accueil du site SunSmart : « Lorsque l’indice atteint 3, protégez-vous des UV »",
+        "entiere": true,
+        "legende": "Cancer Council Victoria and the Victorian Government, *SunSmart Program*, 1988."
+      }
+    ]
+  },
+  {
+    "id": "philippines",
+    "lieu": "Philippines",
+    "latitude": 12.9,
+    "longitude": 121.8,
+    "filtres": [
+      "journee",
+      "annee",
+      "chaleur"
+    ],
+    "texte": "Les Philippines sont en proie aux fortes chaleurs et aux canicules. Pour protéger les enfants de leurs effets, le gouvernement a décidé d’adapter le calendrier scolaire : les cours commencent en juillet et finissent en avril ou en mai pour éviter la période la plus chaude. Les journées sont aussi réparties entre le matin et le soir : aucun cours ne se déroule pendant l’après-midi. Les journées sont allégées en nombre d’heures (environ 4 heures).",
+    "sources": [
+      "https://www.radiofrance.fr/franceinter/podcasts/regarde-le-monde/regarde-le-monde-du-mercredi-23-avril-2025-4163255",
+      "https://lepetitjournal.com/manille/education/systeme-scolaire-philippines-guide-complet-392432"
+    ],
+    "images": []
+  },
+  {
+    "id": "etats-unis",
+    "lieu": "États-Unis",
+    "latitude": 45.5,
+    "longitude": -98.6,
+    "filtres": [
+      "annee",
+      "neige"
+    ],
+    "texte": "Aux États-Unis, des jours d’école sont réservés à la fin de l’année pour compenser d’éventuelles fermetures dues à la neige pendant l’hiver. Ce système permet de réduire l’impact de ces fermetures sur l’apprentissage des élèves, car les cours sont facilement rattrapés.",
+    "sources": [
+      "Heat-Proof-Education-in-Latin-America-and-the-Caribbean.pdf"
+    ],
+    "images": []
+  },
+  {
+    "id": "santa-marta",
+    "lieu": "Santa Marta, Colombie",
+    "latitude": 11.24,
+    "longitude": -74.2,
+    "filtres": [
+      "batiments",
+      "pedagogie",
+      "chaleur"
+    ],
+    "texte": "Les jardins d’enfants Timayui et La Paz ont été réalisés en 2010 par l’équipe Mazzanti pour la fondation Carulla. Ils ont été conçus pour intégrer un système de ventilation adapté aux conditions climatiques locales, un circuit de récupération d’eau de pluie et des façades à haute performance thermique en grès émaillé. Ces innovations architecturales s’ajoutent à un programme pédagogique sur l’agriculture. Les plans et modèles utilisés pour construire cette école sont accessibles en open source selon le souhait de l’architecte : il espérait ainsi permettre à d’autres communautés de construire des écoles sur son modèle. Son architecture modulaire et ouverte permet aussi de faire de l’école un centre communautaire et un organe important de l’inclusion sociale dans la ville.",
+    "sources": [
+      "https://www.ceramicarchitectures.com/obras/school-timayui/",
+      "Heat-Proof-Education-in-Latin-America-and-the-Caribbean.pdf",
+      "https://www.dezeen.com/2012/02/01/timayui-kindergarten-by-el-equipo-de-mazzanti/"
+    ],
+    "images": [
+      {
+        "fichier": "images/santa-marta.webp",
+        "description": "Vue aérienne des jardins d’enfants Timayui, aux toits blancs pointus, au bord d’une rivière",
+        "legende": "El equipo de Mazzanti, *Timayui school*, pour la Fundación Carulla, 2010. Crédit photo : Jorge Gamboa."
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "adaptation",
+    "titre": "Élément adapté",
+    "filtres": [
+      { "id": "journee", "nom": "Organisation de la journée" },
+      { "id": "annee", "nom": "Organisation de l’année" },
+      { "id": "gouvernance", "nom": "Organisation de la gouvernance de l’école" },
+      { "id": "batiments", "nom": "Bâtiments" },
+      { "id": "pedagogie", "nom": "Pédagogie" }
+    ]
+  },
+  {
+    "id": "climat",
+    "titre": "Évènement climatique",
+    "filtres": [
+      { "id": "chaleur", "nom": "Canicules ou fortes chaleurs" },
+      { "id": "inondations", "nom": "Inondations" },
+      { "id": "neige", "nom": "Neige" }
+    ]
+  }
+]
