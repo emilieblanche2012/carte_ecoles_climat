@@ -8,7 +8,8 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "map:simplify": "node scripts/simplify-land.mjs",
-    "images": "node scripts/optimize-images.mjs"
+    "images": "node scripts/optimize-images.mjs",
+    "build:usb": "tsc && vite build --mode usb"
   },
   "devDependencies": {
     "@types/d3-geo": "^3.1.1",
@@ -18,7 +19,8 @@
     "sharp": "^0.35.6",
     "topojson-simplify": "^3.0.3",
     "typescript": "~7.0.2",
-    "vite": "^8.4.0"
+    "vite": "^8.4.0",
+    "vite-plugin-singlefile": "^2.3.4"
   },
   "dependencies": {
     "@fontsource-variable/jost": "^5.3.1",
